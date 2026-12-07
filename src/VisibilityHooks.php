@@ -30,7 +30,7 @@ class VisibilityHooks implements
 	) {
 		// Most of the time we aren't interested in doing anything, simplest
 		// checks first
-		if ( MW_ENTRY_POINT !== 'img_auth' ) {
+		if ( !ImgAuthContext::isActive() ) {
 			return;
 		}
 		// Only trying to affect file reads by anonymous users
