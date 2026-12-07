@@ -51,6 +51,8 @@ jobs:
             mediawiki: '1.43.5'
           - php: '8.3'
             mediawiki: '1.43.8'
+          - php: '8.3'
+            mediawiki: '1.43.13'
     steps:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
@@ -105,6 +107,8 @@ jobs:
             mediawiki: '1.43.5'
           - php: '8.3'
             mediawiki: '1.43.8'
+          - php: '8.3'
+            mediawiki: '1.43.13'
     steps:
       - name: Setup Extension
         uses: actions/checkout@v6

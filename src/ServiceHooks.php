@@ -12,7 +12,7 @@ class ServiceHooks implements MediaWikiServicesHook {
 	/** @inheritDoc */
 	public function onMediaWikiServices( $container ) {
 		// Not always needed
-		if ( MW_ENTRY_POINT !== 'img_auth' ) {
+		if ( !ImgAuthContext::isActive() ) {
 			return;
 		}
 		$container->redefineService(
